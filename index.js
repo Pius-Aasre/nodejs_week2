@@ -15,7 +15,6 @@ const server = express();
 
  const loginPage = (req,res) =>{
   const {username,password} = req.body
-  console.log("Data recieved:" ,username ,password)
   res.send(`<h1>Welcome ${username}</h1>`)
  
 }
